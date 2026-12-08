@@ -40,6 +40,7 @@
 - [How to choose an electrician close to me Las Vegas](https://local-business-guides.github.io/big-red-electric-company-las-vegas/electrician-close-to-me-las-vegas/): Find an electrician close to me Las Vegas property owners can contact to discuss local electrical work and plan a service visit.
 
 ## Newsroom
+- [Las Vegas Readers Can Watch or Hear Big Red Electric Company's Electrician Guide](https://local-business-guides.github.io/big-red-electric-company-las-vegas/news/2026-12-08-las-vegas-readers-can-watch-or-hear-big-red/): Big Red Electric Company has published an electrician guide for Las Vegas, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-08)
 - [Big Red Electric Company Shares Guide to Affordable Electricians in Las Vegas](https://local-business-guides.github.io/big-red-electric-company-las-vegas/news/2026-11-17-big-red-electric-company-shares-guide-to/): Big Red Electric Company has published a guide on finding an affordable electrician in Las Vegas, along with video, podcast and audio versions. (2026-11-17)
 - [Big Red Electric Company Publishes Guide for Las Vegas Electrician Searches](https://local-business-guides.github.io/big-red-electric-company-las-vegas/news/2026-11-16-big-red-electric-company-publishes-guide-for-las/): Big Red Electric Company published a guide on top rated electrician searches in Las Vegas, along with a YouTube video, podcast episode and SoundCloud audio. (2026-11-16)
 - [Big Red Electric Company Releases Guide for Las Vegas Electrical Projects](https://local-business-guides.github.io/big-red-electric-company-las-vegas/news/2026-11-13-big-red-electric-company-releases-guide-for-las/): Big Red Electric Company published a guide for people seeking a local electrician in Las Vegas, with companion video, podcast and audio content. (2026-11-13)
@@ -56,4 +57,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/big-red-electric-company-las-vegas/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/big-red-electric-company-las-vegas/news/rss.xml)
-- [Main resource site](https://big-red-electric-las-vegas-2026.localbusinesses1.chatgpt.site/electrician-las-vegas/)
+- [Main resource site](https://big-red-electric-las-vegas-2026.localbusinesses1.chatgpt.site/resources/)
